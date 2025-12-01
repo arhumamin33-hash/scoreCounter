@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScoreCounter</title>
+</head>
+<body>
+
+    <div class="texts">
+     <h1 class="redText" id="redText">0</h1>
+     <h1 class="blueText" id="blueText">0</h1>
+    </div>
+    
+    <div class="redButtons">
+     <button class="redAdd" id="redAdd" onclick="add('red')">+</button>
+     <button class="blueAdd" id="blueAdd" onclick="add('blue')">+</button>
+    </div>
+
+    <div class="blueButtons">
+     <button class="redMinus" id="redMinus"onclick="minus('red')">-</button>
+     
+     <button class="blueMinus" id="blueMinus" onclick="minus('blue')">-</button>
+    </div>
+
+
+
+    
+   
+
+     <style>
+        .redText{
+            color: red;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 100px;
+            -webkit-text-stroke: 4px black;
+        }
+      
+
+        .blueText{
+            color: blue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 100px;
+            -webkit-text-stroke: 4px black;
+        }
+
+        .texts{
+            gap: 100px;
+            display: flex;
+            justify-content: center;
+        }
+
+        body{
+            background-color:cornsilk;
+        }
+
+        .redAdd{
+            background-color: red;
+            width: 100px;
+            height: 50px;
+            font-size: 35px;
+            color: white;
+            -webkit-text-stroke: 1px black;
+           justify-content: center;
+           cursor: pointer;
+        }
+
+        .redMinus{
+            background-color: red;
+            width: 100px;
+            height: 50px;
+            font-size: 35px;
+            color: white;
+            -webkit-text-stroke: 1px black;
+           justify-content: center;
+           cursor: pointer;
+        }
+
+        .redButtons{
+            grid-template-columns: 1fr;
+            gap: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+         .blueAdd{
+            background-color: blue;
+            width: 100px;
+            height: 50px;
+            font-size: 35px;
+            color: white;
+            -webkit-text-stroke: 1px black;
+           justify-content: center;
+           cursor: pointer;
+        }
+
+        .blueMinus{
+            background-color: blue;
+            width: 100px;
+            height: 50px;
+            font-size: 35px;
+            color: white;
+            -webkit-text-stroke: 1px black;
+           justify-content: center;
+           cursor: pointer;
+        }
+
+        .blueButtons{
+            
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin-top: 10px ;
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+
+
+
+<script>
+
+let redText = document.getElementById("redText")
+let blueText = document.getElementById("blueText")
+
+function add(addingColor){
+ if(addingColor == 'blue'){
+    blueText.textContent = parseInt(blueText.textContent) + 1
+ } else{
+     redText.textContent = parseInt(redText.textContent) + 1
+ }
+
+}
+
+function minus(minusColor){
+ if(minusColor == 'blue'){
+    blueText.textContent = parseInt(blueText.textContent) -1
+ } else{
+     redText.textContent = parseInt(redText.textContent) - 1
+ }
+}
+</script>
+</body>
+</html>
